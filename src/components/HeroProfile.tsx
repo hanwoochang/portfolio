@@ -48,7 +48,7 @@ export const HeroProfile: React.FC<HeroProfileProps> = ({ onOpenProfile }) => {
       </div>
 
       {/* Scrollable Resume Body */}
-      <div className="min-h-0 flex-1 overflow-y-auto pr-1">
+      <div className="-mr-3.5 min-h-0 flex-1 overflow-y-auto pr-3.5">
         {/* Profile Photo & Identity Header */}
         {profile.photoUrl && (
           <div className="mt-3.5 flex items-center gap-3.5 border-b border-console-border/80 pb-3.5">
