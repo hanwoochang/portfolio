@@ -54,10 +54,38 @@ VR 프로젝트를 통해 끈기와 소통을 배웠다면 이후 진행한 Stud
   },
 ];
 
+const initialProjectDocs: Record<string, ProjectDocument[]> = {
+  'ztna-platform': [
+    {
+      id: 'static-ztna-presentation',
+      name: 'ZTNA_Final_Presentation.pdf',
+      mimeType: 'application/pdf',
+      size: 1080301,
+      dataUrl: './docs/ztna-presentation.pdf',
+    },
+  ],
+  'vpn-analysis': [
+    {
+      id: 'static-vpn-report',
+      name: 'VPN_IPSec_VPN&SSL_VPN_보고서.pdf',
+      mimeType: 'application/pdf',
+      size: 1704119,
+      dataUrl: './docs/vpn-report.pdf',
+    },
+    {
+      id: 'static-vpn-presentation',
+      name: 'VPN_IPSec_VPN&SSL_VPN_발표자료.pdf',
+      mimeType: 'application/pdf',
+      size: 848972,
+      dataUrl: './docs/vpn-presentation.pdf',
+    },
+  ],
+};
+
 const STORAGE_KEYS = {
-  profile: 'portfolio_edit_profile_v5',
-  projects: 'portfolio_edit_projects_v5',
-  coverLetter: 'portfolio_edit_cover_letter_v1',
+  profile: 'portfolio_edit_profile_v6',
+  projects: 'portfolio_edit_projects_v6',
+  coverLetter: 'portfolio_edit_cover_letter_v2',
 };
 
 interface PortfolioContextValue {
@@ -131,12 +159,20 @@ export const PortfolioProvider: React.FC<{ children: React.ReactNode }> = ({ chi
   const [coverLetter, setCoverLetter] = useState<CoverLetterSection[]>(() =>
     loadFromStorage(STORAGE_KEYS.coverLetter, initialCoverLetter),
   );
-  const [projectDocs, setProjectDocs] = useState<Record<string, ProjectDocument[]>>({});
+  const [projectDocs, setProjectDocs] = useState<Record<string, ProjectDocument[]>>(initialProjectDocs);
   const [docsLoaded, setDocsLoaded] = useState(false);
 
   useEffect(() => {
     void loadAllDocuments().then((loaded) => {
-      setProjectDocs(loaded);
+      const merged: Record<string, ProjectDocument[]> = { ...initialProjectDocs };
+      for (const [key, docs] of Object.entries(loaded)) {
+        const staticList = merged[key] ?? [];
+        const staticIds = new Set(staticList.map((d) => d.id));
+        const staticNames = new Set(staticList.map((d) => d.name));
+        const extraDocs = docs.filter((d) => !staticIds.has(d.id) && !staticNames.has(d.name));
+        merged[key] = [...staticList, ...extraDocs];
+      }
+      setProjectDocs(merged);
       setDocsLoaded(true);
     });
   }, []);
@@ -210,7 +246,7 @@ export const PortfolioProvider: React.FC<{ children: React.ReactNode }> = ({ chi
     setProfile(initialProfile);
     setProjects(initialProjects);
     setCoverLetter(initialCoverLetter);
-    setProjectDocs({});
+    setProjectDocs(initialProjectDocs);
   };
 
   const exportAllJson = () => {

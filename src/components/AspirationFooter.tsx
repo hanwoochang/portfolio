@@ -83,6 +83,10 @@ export const AspirationFooter: React.FC<CoverLetterModalProps> = ({
   };
 
   const handleOpenPdf = async (doc: ProjectDocument) => {
+    if (!doc.dataUrl.startsWith('data:')) {
+      window.open(doc.dataUrl, '_blank', 'noopener,noreferrer');
+      return;
+    }
     try {
       const res = await fetch(doc.dataUrl);
       const blob = await res.blob();

@@ -136,6 +136,10 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
   };
 
   const handleOpenPdf = async (doc: ProjectDocument) => {
+    if (!doc.dataUrl.startsWith('data:')) {
+      window.open(doc.dataUrl, '_blank', 'noopener,noreferrer');
+      return;
+    }
     try {
       const res = await fetch(doc.dataUrl);
       const blob = await res.blob();

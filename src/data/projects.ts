@@ -54,7 +54,7 @@ export const projectsData: ProjectItem[] = [
     period: '',
     role: '네트워크 토폴로지 설계·CLI 구축 및 프로토콜 보안성 분석 (팀 프로젝트)',
     techStack: ['Cisco Packet Tracer', 'Cisco CLI', 'IPSec VPN', 'SSL VPN'],
-    githubUrl: 'https://github.com/hanwoochang',
+    githubUrl: '',
     images: [],
     background:
       '기업 본·지사 연결 및 원격 근무 환경에서 핵심적으로 쓰이는 IPSec VPN과 SSL VPN의 동작 원리와 보안 취약점을 프로토콜 계층에서 비교 분석하고, 가상 네트워크 토폴로지를 직접 구축하여 터널링과 라우팅 경로를 실습 검증했습니다.',
@@ -95,8 +95,16 @@ export const projectsData: ProjectItem[] = [
     period: '',
     role: 'VR 인터랙션 개발 및 물리·충돌 트러블슈팅',
     techStack: ['Unity', 'C#', 'VR SDK'],
-    githubUrl: 'https://github.com/hanwoochang',
+    githubUrl: 'https://github.com/hanwoochang/VR-Sports',
     images: [],
+    videos: [
+      {
+        id: 'vr-game-demo',
+        url: 'https://youtu.be/IZm7sdbeX4A?si=V4zy_EIK8L-xRcAP',
+        videoId: 'IZm7sdbeX4A',
+        title: 'VR 게임 프로젝트',
+      },
+    ],
     background:
       '팀원들과 기획·개발 파트를 분담해 VR 환경에서 동작하는 3D 게임을 제작한 팀 프로젝트입니다. 처음 다루는 VR SDK와 3D 공간 좌표·물리 엔진 환경에서 발생하는 다양한 런타임 오류를 해결하며 완성도를 높였습니다.',
     sections: [
@@ -128,8 +136,13 @@ export const projectsData: ProjectItem[] = [
     period: '',
     role: 'AI 모델 파이프라인 구현 및 변곡점 시각화',
     techStack: ['Python', 'PyTorch', 'Hugging Face'],
-    githubUrl: 'https://github.com/hanwoochang',
-    images: [],
+    githubUrl: 'https://github.com/hanwoochang/emotionFlow',
+    images: [
+      {
+        src: './images/emotion-flow-result.png',
+        caption: '한국어 감정 흐름 분류 모델 학습 결과 (Loss · F1 · Confusion Matrix)',
+      },
+    ],
     background:
       '연속된 한국어 텍스트 데이터에서 감정의 흐름을 추적하고, 급격한 상태 변화가 일어나는 변곡점(Shift-point)을 정량적으로 탐지하기 위해 구축한 AI 프로젝트입니다.',
     sections: [
@@ -155,7 +168,7 @@ export const projectsData: ProjectItem[] = [
     period: '',
     role: '기능 단위 풀스택 개발 및 GitHub 브랜치 협업',
     techStack: ['React', 'Node.js', 'Spring Boot', 'MySQL', 'GitHub'],
-    githubUrl: 'https://github.com/hanwoochang',
+    githubUrl: 'https://github.com/StudyGroup12/StudyGroup',
     images: [],
     background:
       '다수의 사용자가 일정·스터디를 관리하는 협업 플랫폼(StudyMate)을 웹과 모바일 환경으로 구축하며, 엔터프라이즈 애플리케이션의 전체 계층 구조와 체계적인 GitHub 팀 협업 방식을 실습한 프로젝트입니다.',
