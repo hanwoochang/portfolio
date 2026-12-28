@@ -11,7 +11,6 @@ import {
   Award,
   Github,
   ExternalLink,
-  Briefcase,
   MapPin,
   Plus,
   Trash2,
@@ -69,27 +68,6 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
     updateProfile((prev) => ({
       ...prev,
       certifications: prev.certifications.filter((_, i) => i !== idx),
-    }));
-  };
-
-  const handleActivityChange = (idx: number, val: string) => {
-    updateProfile((prev) => ({
-      ...prev,
-      activities: prev.activities.map((a, i) => (i === idx ? val : a)),
-    }));
-  };
-
-  const handleAddActivity = () => {
-    updateProfile((prev) => ({
-      ...prev,
-      activities: [...prev.activities, '새 활동 입력'],
-    }));
-  };
-
-  const handleRemoveActivity = (idx: number) => {
-    updateProfile((prev) => ({
-      ...prev,
-      activities: prev.activities.filter((_, i) => i !== idx),
     }));
   };
 
@@ -493,49 +471,6 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                   </div>
                 ))}
               </div>
-            </div>
-
-            {/* Activities */}
-            <div className="mt-5">
-              <div className="flex items-center justify-between">
-                <h3 className="flex items-center gap-2 text-sm font-semibold text-white">
-                  <Briefcase className="h-4 w-4 text-genians-teal" />
-                  주요 활동 및 기록
-                </h3>
-                {isEditMode && (
-                  <button
-                    type="button"
-                    onClick={handleAddActivity}
-                    className="inline-flex items-center gap-1 rounded-md border border-genians-teal/40 bg-genians-teal/10 px-2 py-0.5 text-xs text-genians-teal hover:bg-genians-teal/20"
-                  >
-                    <Plus className="h-3 w-3" />
-                    추가
-                  </button>
-                )}
-              </div>
-              <ul className="mt-2 space-y-1.5 rounded-xl border border-console-border bg-console-elevated/60 p-4 text-sm text-gray-300">
-                {profile.activities.map((act, idx) => (
-                  <li key={idx} className="flex items-center gap-2">
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-genians-teal" />
-                    <div className="flex-1">
-                      <EditableText
-                        value={act}
-                        onChange={(val) => handleActivityChange(idx, val)}
-                      />
-                    </div>
-                    {isEditMode && (
-                      <button
-                        type="button"
-                        onClick={() => handleRemoveActivity(idx)}
-                        aria-label="활동 삭제"
-                        className="rounded p-1 text-gray-500 hover:text-red-400"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                      </button>
-                    )}
-                  </li>
-                ))}
-              </ul>
             </div>
 
             {/* Links */}

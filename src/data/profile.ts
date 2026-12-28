@@ -44,10 +44,7 @@ export const profileData: ProfileData = {
       issuer: '한국생산성본부',
     },
   ],
-  activities: [
-    '네트워크·보안·AI 프로젝트 GitHub 지속 기록',
-    'VR 게임 개발 팀 프로젝트 협업 및 트러블슈팅',
-  ],
+  activities: [],
   links: {
     github: 'https://github.com/hanwoochang',
     mainRepo: 'https://github.com/hanwoochang/ZTNA',
