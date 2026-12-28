@@ -161,34 +161,33 @@ export const projectsData: ProjectItem[] = [
     id: 'fullstack-studymate',
     category: 'sub',
     badge: 'SUB PROJECT 03',
-    title: '스터디 그룹 협업 플랫폼 개발 (StudyMate)',
-    subtitle: 'React·Spring Boot 웹 풀스택 구축 및 GitHub 브랜치·CI/CD 협업',
+    title: '협업 관리 플랫폼 개발 (StudyMate)',
+    subtitle: '웹·모바일 풀스택 아키텍처 구축 및 GitHub 브랜치 기반 협업',
     summary:
-      '스터디 그룹 관리 웹 플랫폼(StudyMate)을 React·Spring Boot·H2로 구축하며 Spring Security 기반 JWT 인증과 GitHub 브랜치 전략·Actions CI/CD로 협업했습니다.',
+      '스터디·협업 관리 플랫폼(StudyMate)을 웹·모바일로 구축하며 REST API, 인증/세션, H2 데이터베이스를 연동하고 기능 단위 GitHub 브랜치 전략으로 협업했습니다.',
     period: '',
-    role: '도메인 단위 웹 풀스택 개발 및 GitHub 브랜치 협업',
-    techStack: ['React', 'TypeScript', 'Spring Boot', 'H2', 'GitHub Actions'],
+    role: '기능 단위 풀스택 개발 및 GitHub 브랜치 협업',
+    techStack: ['React', 'Node.js', 'Spring Boot', 'H2', 'GitHub'],
     githubUrl: 'https://github.com/StudyGroup12/StudyGroup',
     images: [],
     background:
-      '다수의 사용자가 스터디 그룹·일정·출석·학습 목표를 함께 관리하는 웹 서비스(StudyMate / StudyGroup)를 구축하며, 도메인 기반 웹 애플리케이션의 전체 계층 구조와 체계적인 GitHub 팀 협업·자동화 방식을 실습한 프로젝트입니다.',
+      '다수의 사용자가 일정·스터디를 관리하는 협업 플랫폼(StudyMate)을 웹과 모바일 환경으로 구축하며, 엔터프라이즈 애플리케이션의 전체 계층 구조와 체계적인 GitHub 팀 협업 방식을 실습한 프로젝트입니다.',
     sections: [
       {
-        title: '1. React·Spring Boot 웹 풀스택 및 JWT 인증·데이터 계층 구현',
+        title: '1. 웹·모바일 풀스택 및 데이터 계층 구현',
         items: [
-          'React(TypeScript·Vite) 프론트엔드와 Java 21·Spring Boot 3 REST API 서버를 연동하고, Spring Security + JWT(Access/Refresh Token) 기반 인증 구조 구현',
-          '도메인별 패키지 분리(auth, group, schedule, todo, studytime 등) 및 Spring Data JPA와 파일 기반 H2 데이터베이스 연동으로 CRUD API 구축',
+          'React 기반 프론트엔드와 Spring Boot·Node.js REST API 서버 연동 및 사용자 인증·세션 관리 구현',
+          'H2 관계형 데이터베이스 스키마 설계 및 CRUD API 통신 구조 구축',
         ],
       },
       {
-        title: '2. GitHub 브랜치 전략 및 GitHub Actions CI/CD 협업',
+        title: '2. GitHub 브랜치 전략 기반 분업 및 병합',
         items: [
-          '동시 개발 시 발생하는 코드 충돌을 방지하기 위해 main/dev 및 기능 단위 브랜치를 분리하고, 변경 사항 공유 및 리뷰 후 안전하게 병합(Merge)하는 협업 프로세스 운영',
-          'GitHub Actions로 push·PR마다 백엔드(Gradle 빌드·테스트)와 프론트엔드(Lint·Build)를 자동 검증하고, main 통과 시 데모 저장소로 자동 동기화되는 CI/CD 파이프라인 구성',
+          '동시 개발 시 발생하는 코드 충돌을 방지하기 위해 기능 단위 브랜치를 분리하고, 변경 사항 공유 및 리뷰 후 안전하게 병합(Merge)하는 협업 프로세스 운영',
         ],
       },
     ],
     insight:
-      '클라이언트-API 서버-JWT 인증-DB 전반의 동작 구조 이해와 규칙 기반의 GitHub 브랜치·CI/CD 협업 경험을 함께 갖추었습니다.',
+      '클라이언트-API 서버-RDBMS 전반의 동작 구조 이해와 규칙 기반의 GitHub 협업 경험을 함께 갖추었습니다.',
   },
 ];
