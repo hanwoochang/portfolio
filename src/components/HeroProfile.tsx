@@ -33,25 +33,25 @@ export const HeroProfile: React.FC<HeroProfileProps> = ({ onOpenProfile }) => {
           onOpenProfile();
         }
       }}
-      className="group flex h-full cursor-pointer flex-col justify-between rounded-2xl border border-console-border bg-console-surface/90 p-5 transition-colors hover:border-genians-green hover:bg-console-elevated hover:shadow-xl hover:shadow-genians-green/10 focus:outline-none focus:ring-2 focus:ring-genians-green"
+      className="group flex h-full min-h-0 cursor-pointer flex-col rounded-2xl border border-console-border bg-console-surface/90 p-5 transition-colors hover:border-genians-green hover:bg-console-elevated hover:shadow-xl hover:shadow-genians-green/10 focus:outline-none focus:ring-2 focus:ring-genians-green"
     >
       {/* Top Header */}
-      <div className="min-h-0 flex-1 flex flex-col justify-between">
-        <div>
-          <div className="flex items-center justify-between gap-2 border-b border-console-border pb-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-genians-green/40 bg-genians-green/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-genians-green">
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-genians-green" />
-              RESUME SUMMARY
-            </span>
-            <span className="inline-flex items-center gap-1 text-xs text-gray-400 transition-colors group-hover:text-genians-green">
-              세부사항
-              <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </span>
-          </div>
+      <div className="flex shrink-0 items-center justify-between gap-2 border-b border-console-border pb-3">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-genians-green/40 bg-genians-green/10 px-2.5 py-0.5 font-mono text-[11px] font-medium text-genians-green">
+          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-genians-green" />
+          RESUME SUMMARY
+        </span>
+        <span className="inline-flex items-center gap-1 text-xs text-gray-400 transition-colors group-hover:text-genians-green">
+          세부사항
+          <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+        </span>
+      </div>
 
-          {/* Profile Photo & Identity Header */}
-          {profile.photoUrl && (
-            <div className="mt-3.5 flex items-center gap-3.5 border-b border-console-border/80 pb-3.5">
+      {/* Scrollable Resume Body */}
+      <div className="min-h-0 flex-1 overflow-y-auto pr-1">
+        {/* Profile Photo & Identity Header */}
+        {profile.photoUrl && (
+          <div className="mt-3.5 flex items-center gap-3.5 border-b border-console-border/80 pb-3.5">
               <img
                 src={profile.photoUrl}
                 alt={`${profile.name} 증명사진`}
@@ -211,11 +211,10 @@ export const HeroProfile: React.FC<HeroProfileProps> = ({ onOpenProfile }) => {
               </div>
             </div>
           </div>
-        </div>
       </div>
 
       {/* Bottom Bar */}
-      <div className="mt-4 flex items-center justify-between gap-2 border-t border-console-border pt-3">
+      <div className="mt-3 flex shrink-0 items-center justify-between gap-2 border-t border-console-border pt-3">
         <span className="text-[11px] font-medium text-genians-green">
           클릭하여 졸업·병역·취득일 세부정보 보기
         </span>

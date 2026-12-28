@@ -50,7 +50,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
           onClick();
         }
       }}
-      className={`group relative flex cursor-pointer flex-col justify-between rounded-2xl border p-5 transition-colors focus:outline-none focus:ring-2 focus:ring-genians-green sm:p-6 ${
+      className={`group relative flex h-full min-h-0 cursor-pointer flex-col justify-between overflow-y-auto rounded-2xl border p-5 transition-colors focus:outline-none focus:ring-2 focus:ring-genians-green sm:p-6 ${
         isHovered
           ? isMain
             ? 'border-genians-green bg-console-elevated shadow-xl shadow-genians-green/10'
@@ -92,7 +92,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         </h3>
       </div>
 
-      <div className="mt-4 flex items-center gap-1.5 overflow-hidden pt-3">
+      <div className="mt-4 flex shrink-0 items-center gap-1.5 overflow-hidden pt-3">
         {project.techStack.slice(0, isMain ? 3 : 2).map((tech) => (
           <span
             key={tech}
