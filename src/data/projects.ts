@@ -161,22 +161,22 @@ export const projectsData: ProjectItem[] = [
     id: 'fullstack-studymate',
     category: 'sub',
     badge: 'SUB PROJECT 03',
-    title: '협업 관리 플랫폼 개발 (StudyMate)',
-    subtitle: '웹·모바일 풀스택 아키텍처 구축 및 GitHub 브랜치 기반 협업',
+    title: '협업 관리 플랫폼 개발 (StudyGroup)',
+    subtitle: '웹 풀스택 아키텍처 구축 및 GitHub 브랜치 기반 협업',
     summary:
-      '스터디·협업 관리 플랫폼(StudyMate)을 웹·모바일로 구축하며 REST API, 인증/세션, H2 데이터베이스를 연동하고 기능 단위 GitHub 브랜치 전략으로 협업했습니다.',
+      '스터디·협업 관리 플랫폼(StudyGroup)을 웹 환경으로 구축하며 REST API, JWT 인증, H2 데이터베이스를 연동하고 기능 단위 GitHub 브랜치 전략으로 협업했습니다.',
     period: '',
     role: '기능 단위 풀스택 개발 및 GitHub 브랜치 협업',
-    techStack: ['React', 'Node.js', 'Spring Boot', 'H2', 'GitHub'],
+    techStack: ['React', 'Spring Boot', 'H2', 'GitHub'],
     githubUrl: 'https://github.com/StudyGroup12/StudyGroup',
     images: [],
     background:
-      '다수의 사용자가 일정·스터디를 관리하는 협업 플랫폼(StudyMate)을 웹과 모바일 환경으로 구축하며, 엔터프라이즈 애플리케이션의 전체 계층 구조와 체계적인 GitHub 팀 협업 방식을 실습한 프로젝트입니다.',
+      '다수의 사용자가 일정·스터디를 관리하는 협업 플랫폼(StudyGroup)을 웹 환경으로 구축하며, 웹 애플리케이션의 전체 계층 구조와 체계적인 GitHub 팀 협업 방식을 실습한 프로젝트입니다.',
     sections: [
       {
-        title: '1. 웹·모바일 풀스택 및 데이터 계층 구현',
+        title: '1. 웹 풀스택 및 데이터 계층 구현',
         items: [
-          'React 기반 프론트엔드와 Spring Boot·Node.js REST API 서버 연동 및 사용자 인증·세션 관리 구현',
+          'React 기반 프론트엔드와 Spring Boot REST API 서버 연동 및 JWT 기반 로그인·회원 인증 구현',
           'H2 관계형 데이터베이스 스키마 설계 및 CRUD API 통신 구조 구축',
         ],
       },
