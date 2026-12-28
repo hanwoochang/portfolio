@@ -112,10 +112,10 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
             exit={{ opacity: 0, scale: 0.95, y: 8 }}
             transition={{ type: 'spring', stiffness: 320, damping: 28 }}
             onClick={(e) => e.stopPropagation()}
-            className="relative max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-console-border bg-console-surface p-6 shadow-2xl sm:p-8"
+            className="relative flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl border border-console-border bg-console-surface p-6 shadow-2xl sm:p-8"
           >
             {/* Header */}
-            <div className="flex items-start justify-between gap-4 border-b border-console-border pb-5">
+            <div className="flex shrink-0 items-start justify-between gap-4 border-b border-console-border pb-5">
               <div className="flex flex-1 items-center gap-4">
                 {profile.photoUrl && (
                   <img
@@ -159,7 +159,9 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
               </button>
             </div>
 
-            {/* Core Identity */}
+            {/* Scrollable Body */}
+            <div className="-mr-4 min-h-0 flex-1 overflow-y-auto pr-4 sm:-mr-6 sm:pr-6">
+              {/* Core Identity */}
             <div className="mt-5 rounded-xl border border-genians-green/30 bg-genians-green/5 p-4 text-sm leading-relaxed text-gray-200">
               <EditableText
                 value={profile.coreIdentity}
@@ -591,6 +593,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({ isOpen, onClose }) =
                   </a>
                 </div>
               )}
+            </div>
             </div>
           </motion.div>
         </motion.div>
