@@ -64,7 +64,16 @@ export const projectsData: ProjectItem[] = [
     role: '네트워크 토폴로지 설계·CLI 구축 및 프로토콜 보안성 분석 (팀 프로젝트)',
     techStack: ['Cisco Packet Tracer', 'Cisco CLI', 'IPSec VPN', 'SSL VPN'],
     githubUrl: '',
-    images: [],
+    images: [
+      {
+        src: './images/vpn-packet-tracer.jpg',
+        caption: 'Cisco Packet Tracer Site-to-Site VPN 터널링 토폴로지 및 tracert 경로 검증',
+      },
+      {
+        src: './images/vpn-comparison.jpg',
+        caption: 'IPSec VPN vs SSL VPN 프로토콜·보안·확장성 항목별 비교 분석표',
+      },
+    ],
     background:
       '기업 본·지사 연결 및 원격 근무 환경에서 핵심적으로 쓰이는 IPSec VPN과 SSL VPN의 동작 원리와 보안 취약점을 프로토콜 계층에서 비교 분석하고, 가상 네트워크 토폴로지를 직접 구축하여 터널링과 라우팅 경로를 실습 검증했습니다.',
     sections: [
