@@ -14,7 +14,16 @@ export const projectsData: ProjectItem[] = [
     role: '아키텍처 설계, 풀스택 개발, 클라우드 배포 및 보안성 검증',
     techStack: ['TypeScript', 'React', 'Node.js', 'AWS EC2', 'Nginx'],
     githubUrl: 'https://github.com/hanwoochang/ZTNA',
-    images: [],
+    images: [
+      {
+        src: './images/ztna-architecture.jpg',
+        caption: 'ZTNA 시스템 아키텍처 (Client · Policy Server(PDP) · Gateway(PEP) · Target Server)',
+      },
+      {
+        src: './images/ztna-benchmark.jpg',
+        caption: 'AWS EC2 실측 보안 오버헤드 벤치마크 결과 (1.851 ms · 291.1 RPS)',
+      },
+    ],
     background:
       '기존 VPN 기반 경계 보안은 최초 1회 로그인 이후 내부 자원에 과도한 신뢰를 부여해, 계정 탈취나 단말 감염 시 측면 이동(Lateral Movement) 공격에 취약합니다. 이를 해결하기 위해 NIST SP 800-207 및 KISA 「제로트러스트 가이드라인 2.0」 표준을 실제 사내 근태관리 서비스 아키텍처에 적용·구현하고 실운영 환경에서 보안성과 성능을 검증했습니다.',
     sections: [
